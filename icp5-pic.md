@@ -1,0 +1,9 @@
+icp5
+https://github.com/albattawi/python/blob/master/Documentaion/icp5/outlier1.PNG
+https://github.com/albattawi/python/blob/master/Documentaion/icp5/outlier2.PNG
+https://github.com/albattawi/python/blob/master/Documentaion/icp5/outlier3.PNG
+https://github.com/albattawi/python/blob/master/Documentaion/icp5/outlier4.PNG
+https://github.com/albattawi/python/blob/master/Documentaion/icp5/wine1.PNG
+https://github.com/albattawi/python/blob/master/Documentaion/icp5/wine2.PNG
+https://github.com/albattawi/python/blob/master/Documentaion/icp5/wine3.PNG
+https://github.com/albattawi/python/blob/master/Documentaion/icp5/wine4.PNG
