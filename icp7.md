@@ -7,4 +7,6 @@ and also change the tfidfvectorizer to use bigram i use Count Vector its appear 
 
 
 
-in the Q2
+in the Q2 
+Extract the file and Saved it in input.txt and apply tokenization, POSc, Stemmingd, Lemmatization e,Trigramf.
+, Named Entity Recognitionan. when i apply tokenization i apply stokens &wtokens each of them i buted in text file for organized
