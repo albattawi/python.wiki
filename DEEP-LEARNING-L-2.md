@@ -10,4 +10,5 @@ change the number of hidden layer and the activation to sigmoid  and evaluate th
 
 
 ####Q4
-I Run the same code without scaling the images,its appear for me the loss heigher than accuracy(loss: 8.1496 - accuracy: 0.4943 - val_loss: 8.5287 - val_accuracy: 0.4707) but after i applied the tanh method  the accuracy change became heigher than loss
+I Run the same code without scaling the images,with( activation='relu')its appear for me the loss heigher than accuracy(loss: 8.1496 - accuracy: 0.4943 - val_loss: 8.5287 - val_accuracy: 0.4707) but after( i applied the activation= tanh )  the accuracy change became heigher than loss
+(loss: 0.0700 - accuracy: 0.9774 - val_loss: 0.0957 - val_accuracy: 0.9705).
