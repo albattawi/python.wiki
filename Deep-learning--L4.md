@@ -6,7 +6,7 @@ From source code follow instruction as needed ,first use set_image_data_format()
 save the model output results to h5 file withe name model because take long time to running.
 
 ## Q2 
- predict the first 4 image of the test data,with using loop print the predicate, show the image & print the title for the first four images.
+ predict the first 4 image of the test data,with using loop print the predicate, show the image & print the title for the first four images.as show in document image
 
 
 
