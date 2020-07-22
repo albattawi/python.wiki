@@ -19,3 +19,9 @@ https://github.com/albattawi/python/blob/master/Documentaion/Deeplearning%20L5/Q
 
 ### Q3
 Apply the code on spam data as shown in pic-
+
+https://github.com/albattawi/python/blob/master/Documentaion/Deeplearning%20L5/Q3sourcecode1.PNG
+https://github.com/albattawi/python/blob/master/Documentaion/Deeplearning%20L5/Q3sourcecode2.PNG
+https://github.com/albattawi/python/blob/master/Documentaion/Deeplearning%20L5/Q3sourcecode3.PNG
+https://github.com/albattawi/python/blob/master/Documentaion/Deeplearning%20L5/Q3sourcecode4.PNG
+https://github.com/albattawi/python/blob/master/Documentaion/Deeplearning%20L5/Q3output.PNG
